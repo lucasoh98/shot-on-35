@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shot on 35 — Film Presets for Mobile Photography</title>
-<meta name="description" content="Turn your photos into film. 30+ analog film presets powered by GPU. Free on Android.">
+<meta name="description" content="Turn your photos into film. 30+ analog film presets powered by GPU. Free on Android and iOS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
@@ -42,6 +42,9 @@
   .hero p { font-size: 17px; color: var(--dim); max-width: 480px; margin: 0 auto 32px; line-height: 1.7; }
   .hero-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #000; font-weight: 700; font-size: 14px; padding: 14px 28px; border-radius: 12px; text-decoration: none; letter-spacing: 0.3px; transition: background 0.2s; }
   .hero-cta:hover { background: var(--accent2); }
+  .hero-cta-sec { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: var(--text); font-weight: 700; font-size: 14px; padding: 13px 28px; border-radius: 12px; text-decoration: none; letter-spacing: 0.3px; border: 1px solid rgba(255,255,255,0.15); transition: border-color 0.2s; }
+  .hero-cta-sec:hover { border-color: rgba(255,255,255,0.35); }
+  .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
   .hero-sub { margin-top: 12px; font-size: 12px; color: var(--dimmer); }
 
   /* Before/After Slider */
@@ -165,7 +168,7 @@
 
 <nav>
   <div class="inner">
-    <div class="logo"><img src="icon.png" alt="Shot on 35">Shot on 35 <span>Film Presets</span></div>
+    <div class="logo"><img src="assets/icon.png" alt="Shot on 35">Shot on 35 <span>Film Presets</span></div>
     <div class="links">
       <a href="#compare">Presets</a>
       <a href="#features">Features</a>
@@ -177,10 +180,13 @@
 <!-- ============================== HERO ============================== -->
 
 <section class="hero">
-  <div class="hero-badge">Free on Android</div>
+  <div class="hero-badge">Free · Android & iOS</div>
   <h1>Turn your photos into <em>film</em></h1>
   <p>30+ analog film presets powered by GPU. No subscriptions, no watermarks. Just beautiful photos.</p>
-  <p class="hero-sub">Coming soon to Google Play</p>
+  <div class="hero-btns">
+    <a class="hero-cta" href="https://play.google.com/store/apps/details?id=com.shoton35.app" target="_blank" rel="noopener">Google Play</a>
+    <a class="hero-cta-sec" href="https://apps.apple.com/app/id6828997498" target="_blank" rel="noopener">App Store</a>
+  </div>
 </section>
 
 <!-- =========================== FILM STRIP ============================ -->
@@ -310,7 +316,7 @@
     <div class="feature">
       <div class="feature-icon"><span class="material-symbols-outlined">speed</span></div>
       <h3>Lightweight</h3>
-      <p>Small APK, low memory usage. Runs smoothly on budget devices from Android 7+.</p>
+      <p>Small app size, low memory usage. Runs smoothly on budget Android devices (7+) and iPhone (iOS 16.4+).</p>
     </div>
   </div>
 </section>
@@ -352,7 +358,7 @@
   <p>You can remove all ads with a one-time in-app purchase.</p>
 
   <h3>In-app purchases</h3>
-  <p>Purchases are processed entirely by Google Play. We do not collect or store any payment information.</p>
+  <p>Purchases are processed entirely by Google Play (Android) or Apple App Store (iOS). We do not collect or store any payment information.</p>
 
   <h3>Children's privacy</h3>
   <p>The App is not directed at children under 13. We do not knowingly collect information from children.</p>
@@ -361,7 +367,8 @@
   <ul>
     <li><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry</a> — crash reporting</li>
     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a> — advertising</li>
-    <li><a href="https://play.google.com/intl/en/about/play-terms/" target="_blank" rel="noopener">Google Play</a> — app distribution and payments</li>
+    <li><a href="https://play.google.com/intl/en/about/play-terms/" target="_blank" rel="noopener">Google Play</a> — Android app distribution and payments</li>
+    <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a> — iOS app distribution and payments</li>
   </ul>
 
   <h3>Changes to this policy</h3>
